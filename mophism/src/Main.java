@@ -6,6 +6,7 @@ public class Main {
         Machine m= new Machine(90,"SUV","Toyota",134);
 
         e.action();
+        en.action();
         en.DisplayDetails();
         m.action();
     }
