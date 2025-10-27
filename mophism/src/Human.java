@@ -7,4 +7,10 @@ public class Human extends Entity {
         Occupation = occupation;
         this.age = age;
     }
+
+    void action() {
+        System.out.println("Age" + " " + age);
+        System.out.println("Occupation" + " " + Occupation);
+    }
+
 }
